@@ -100,6 +100,7 @@
 | [0739-daily-temperatures](https://github.com/DEEPAKHP2005/leetcode/tree/master/0739-daily-temperatures) |
 | [0876-hand-of-straights](https://github.com/DEEPAKHP2005/leetcode/tree/master/0876-hand-of-straights) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/0882-peak-index-in-a-mountain-array) |
+| [0890-lemonade-change](https://github.com/DEEPAKHP2005/leetcode/tree/master/0890-lemonade-change) |
 | [0901-advantage-shuffle](https://github.com/DEEPAKHP2005/leetcode/tree/master/0901-advantage-shuffle) |
 | [0917-boats-to-save-people](https://github.com/DEEPAKHP2005/leetcode/tree/master/0917-boats-to-save-people) |
 | [0943-sum-of-subarray-minimums](https://github.com/DEEPAKHP2005/leetcode/tree/master/0943-sum-of-subarray-minimums) |
@@ -389,6 +390,7 @@
 | [0738-monotone-increasing-digits](https://github.com/DEEPAKHP2005/leetcode/tree/master/0738-monotone-increasing-digits) |
 | [0778-reorganize-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/0778-reorganize-string) |
 | [0876-hand-of-straights](https://github.com/DEEPAKHP2005/leetcode/tree/master/0876-hand-of-straights) |
+| [0890-lemonade-change](https://github.com/DEEPAKHP2005/leetcode/tree/master/0890-lemonade-change) |
 | [0901-advantage-shuffle](https://github.com/DEEPAKHP2005/leetcode/tree/master/0901-advantage-shuffle) |
 | [0917-boats-to-save-people](https://github.com/DEEPAKHP2005/leetcode/tree/master/0917-boats-to-save-people) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/DEEPAKHP2005/leetcode/tree/master/0957-minimum-add-to-make-parentheses-valid) |
