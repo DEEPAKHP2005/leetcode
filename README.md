@@ -158,6 +158,7 @@
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/DEEPAKHP2005/leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2497-maximum-matching-of-players-with-trainers](https://github.com/DEEPAKHP2005/leetcode/tree/master/2497-maximum-matching-of-players-with-trainers) |
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
+| [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
 | [2767-maximum-sum-with-exactly-k-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2767-maximum-sum-with-exactly-k-elements) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2844-sum-of-squares-of-special-elements) |
 | [2891-maximum-beauty-of-an-array-after-applying-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2891-maximum-beauty-of-an-array-after-applying-operation) |
@@ -433,6 +434,7 @@
 | [2497-maximum-matching-of-players-with-trainers](https://github.com/DEEPAKHP2005/leetcode/tree/master/2497-maximum-matching-of-players-with-trainers) |
 | [2704-maximum-difference-by-remapping-a-digit](https://github.com/DEEPAKHP2005/leetcode/tree/master/2704-maximum-difference-by-remapping-a-digit) |
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
+| [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
 | [2767-maximum-sum-with-exactly-k-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2767-maximum-sum-with-exactly-k-elements) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [3738-make-array-non-decreasing](https://github.com/DEEPAKHP2005/leetcode/tree/master/3738-make-array-non-decreasing) |
@@ -499,6 +501,7 @@
 | [2497-maximum-matching-of-players-with-trainers](https://github.com/DEEPAKHP2005/leetcode/tree/master/2497-maximum-matching-of-players-with-trainers) |
 | [2646-kth-largest-sum-in-a-binary-tree](https://github.com/DEEPAKHP2005/leetcode/tree/master/2646-kth-largest-sum-in-a-binary-tree) |
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
+| [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
 | [2891-maximum-beauty-of-an-array-after-applying-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2891-maximum-beauty-of-an-array-after-applying-operation) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/DEEPAKHP2005/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
