@@ -1,7 +1,7 @@
 class Solution {
 public:
     int minDifference(vector<int>& nums) {
-        sort(nums.begin(), nums.end());
+        ranges::sort(nums);
         int n = nums.size();
         if(n <= 4){
            return 0;
