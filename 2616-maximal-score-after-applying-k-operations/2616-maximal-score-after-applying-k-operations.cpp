@@ -10,12 +10,13 @@ public:
             long long n = pq.top();
             pq.pop();
             score += n;
-            if(n % 3==0){
-                pq.push(n/3);
-            }
-            else{
-                pq.push(n/3 + 1);
-            }
+            // if(n % 3==0){
+            //     pq.push(n/3);
+            // }
+            // else{
+            //     pq.push(n/3 + 1);
+            // }
+            pq.push(ceil((double)n / 3));
             k--;
         }
         return score;
