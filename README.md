@@ -141,6 +141,7 @@
 | [1930-maximum-number-of-consecutive-values-you-can-make](https://github.com/DEEPAKHP2005/leetcode/tree/master/1930-maximum-number-of-consecutive-values-you-can-make) |
 | [1938-minimum-operations-to-make-the-array-increasing](https://github.com/DEEPAKHP2005/leetcode/tree/master/1938-minimum-operations-to-make-the-array-increasing) |
 | [1956-maximum-element-after-decreasing-and-rearranging](https://github.com/DEEPAKHP2005/leetcode/tree/master/1956-maximum-element-after-decreasing-and-rearranging) |
+| [1961-maximum-ice-cream-bars](https://github.com/DEEPAKHP2005/leetcode/tree/master/1961-maximum-ice-cream-bars) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/DEEPAKHP2005/leetcode/tree/master/1966-frequency-of-the-most-frequent-element) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 | [2026-merge-triplets-to-form-target-triplet](https://github.com/DEEPAKHP2005/leetcode/tree/master/2026-merge-triplets-to-form-target-triplet) |
@@ -429,6 +430,7 @@
 | [1930-maximum-number-of-consecutive-values-you-can-make](https://github.com/DEEPAKHP2005/leetcode/tree/master/1930-maximum-number-of-consecutive-values-you-can-make) |
 | [1938-minimum-operations-to-make-the-array-increasing](https://github.com/DEEPAKHP2005/leetcode/tree/master/1938-minimum-operations-to-make-the-array-increasing) |
 | [1956-maximum-element-after-decreasing-and-rearranging](https://github.com/DEEPAKHP2005/leetcode/tree/master/1956-maximum-element-after-decreasing-and-rearranging) |
+| [1961-maximum-ice-cream-bars](https://github.com/DEEPAKHP2005/leetcode/tree/master/1961-maximum-ice-cream-bars) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/DEEPAKHP2005/leetcode/tree/master/1966-frequency-of-the-most-frequent-element) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 | [2026-merge-triplets-to-form-target-triplet](https://github.com/DEEPAKHP2005/leetcode/tree/master/2026-merge-triplets-to-form-target-triplet) |
@@ -505,6 +507,7 @@
 | [1829-maximum-units-on-a-truck](https://github.com/DEEPAKHP2005/leetcode/tree/master/1829-maximum-units-on-a-truck) |
 | [1930-maximum-number-of-consecutive-values-you-can-make](https://github.com/DEEPAKHP2005/leetcode/tree/master/1930-maximum-number-of-consecutive-values-you-can-make) |
 | [1956-maximum-element-after-decreasing-and-rearranging](https://github.com/DEEPAKHP2005/leetcode/tree/master/1956-maximum-element-after-decreasing-and-rearranging) |
+| [1961-maximum-ice-cream-bars](https://github.com/DEEPAKHP2005/leetcode/tree/master/1961-maximum-ice-cream-bars) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/DEEPAKHP2005/leetcode/tree/master/1966-frequency-of-the-most-frequent-element) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 | [2049-eliminate-maximum-number-of-monsters](https://github.com/DEEPAKHP2005/leetcode/tree/master/2049-eliminate-maximum-number-of-monsters) |
@@ -603,6 +606,7 @@
 | ------- |
 | [0561-array-partition](https://github.com/DEEPAKHP2005/leetcode/tree/master/0561-array-partition) |
 | [1137-height-checker](https://github.com/DEEPAKHP2005/leetcode/tree/master/1137-height-checker) |
+| [1961-maximum-ice-cream-bars](https://github.com/DEEPAKHP2005/leetcode/tree/master/1961-maximum-ice-cream-bars) |
 | [2148-minimum-number-of-moves-to-seat-everyone](https://github.com/DEEPAKHP2005/leetcode/tree/master/2148-minimum-number-of-moves-to-seat-everyone) |
 ## Bubble Sort
 |  |
