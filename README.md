@@ -189,6 +189,7 @@
 | [4354-unique-middle-element](https://github.com/DEEPAKHP2005/leetcode/tree/master/4354-unique-middle-element) |
 | [4369-even-number-of-knight-moves](https://github.com/DEEPAKHP2005/leetcode/tree/master/4369-even-number-of-knight-moves) |
 | [4378-nearest-available-drone](https://github.com/DEEPAKHP2005/leetcode/tree/master/4378-nearest-available-drone) |
+| [4384-elevator-requests-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4384-elevator-requests-i) |
 | [4390-minimum-bishop-moves-to-reach-target](https://github.com/DEEPAKHP2005/leetcode/tree/master/4390-minimum-bishop-moves-to-reach-target) |
 | [4415-count-values-with-equally-spaced-occurrences-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4415-count-values-with-equally-spaced-occurrences-i) |
 | [4418-number-of-intersecting-interval-pairs-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4418-number-of-intersecting-interval-pairs-i) |
@@ -270,6 +271,7 @@
 | [2299-merge-nodes-in-between-zeros](https://github.com/DEEPAKHP2005/leetcode/tree/master/2299-merge-nodes-in-between-zeros) |
 | [2470-removing-stars-from-a-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/2470-removing-stars-from-a-string) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
+| [4384-elevator-requests-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4384-elevator-requests-i) |
 ## Sliding Window
 |  |
 | ------- |
