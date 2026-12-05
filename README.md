@@ -367,6 +367,7 @@
 | [2300-construct-string-with-repeat-limit](https://github.com/DEEPAKHP2005/leetcode/tree/master/2300-construct-string-with-repeat-limit) |
 | [2427-first-letter-to-appear-twice](https://github.com/DEEPAKHP2005/leetcode/tree/master/2427-first-letter-to-appear-twice) |
 | [2470-removing-stars-from-a-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/2470-removing-stars-from-a-string) |
+| [2828-lexicographically-smallest-string-after-substring-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2828-lexicographically-smallest-string-after-substring-operation) |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3194-find-words-containing-character](https://github.com/DEEPAKHP2005/leetcode/tree/master/3194-find-words-containing-character) |
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
@@ -459,6 +460,7 @@
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
 | [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
 | [2767-maximum-sum-with-exactly-k-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2767-maximum-sum-with-exactly-k-elements) |
+| [2828-lexicographically-smallest-string-after-substring-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2828-lexicographically-smallest-string-after-substring-operation) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [3738-make-array-non-decreasing](https://github.com/DEEPAKHP2005/leetcode/tree/master/3738-make-array-non-decreasing) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/DEEPAKHP2005/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
