@@ -172,6 +172,7 @@
 | [2767-maximum-sum-with-exactly-k-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2767-maximum-sum-with-exactly-k-elements) |
 | [2844-sum-of-squares-of-special-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2844-sum-of-squares-of-special-elements) |
 | [2891-maximum-beauty-of-an-array-after-applying-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2891-maximum-beauty-of-an-array-after-applying-operation) |
+| [3094-minimum-number-of-operations-to-make-array-empty](https://github.com/DEEPAKHP2005/leetcode/tree/master/3094-minimum-number-of-operations-to-make-array-empty) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3194-find-words-containing-character](https://github.com/DEEPAKHP2005/leetcode/tree/master/3194-find-words-containing-character) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
@@ -256,6 +257,7 @@
 | [2421-maximum-number-of-pairs-in-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/2421-maximum-number-of-pairs-in-array) |
 | [2427-first-letter-to-appear-twice](https://github.com/DEEPAKHP2005/leetcode/tree/master/2427-first-letter-to-appear-twice) |
 | [2677-cousins-in-binary-tree-ii](https://github.com/DEEPAKHP2005/leetcode/tree/master/2677-cousins-in-binary-tree-ii) |
+| [3094-minimum-number-of-operations-to-make-array-empty](https://github.com/DEEPAKHP2005/leetcode/tree/master/3094-minimum-number-of-operations-to-make-array-empty) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/DEEPAKHP2005/leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
@@ -471,6 +473,7 @@
 | [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
 | [2767-maximum-sum-with-exactly-k-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2767-maximum-sum-with-exactly-k-elements) |
 | [2828-lexicographically-smallest-string-after-substring-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2828-lexicographically-smallest-string-after-substring-operation) |
+| [3094-minimum-number-of-operations-to-make-array-empty](https://github.com/DEEPAKHP2005/leetcode/tree/master/3094-minimum-number-of-operations-to-make-array-empty) |
 | [3351-maximize-happiness-of-selected-children](https://github.com/DEEPAKHP2005/leetcode/tree/master/3351-maximize-happiness-of-selected-children) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [3738-make-array-non-decreasing](https://github.com/DEEPAKHP2005/leetcode/tree/master/3738-make-array-non-decreasing) |
@@ -609,6 +612,7 @@
 | [2362-minimum-rounds-to-complete-all-tasks](https://github.com/DEEPAKHP2005/leetcode/tree/master/2362-minimum-rounds-to-complete-all-tasks) |
 | [2421-maximum-number-of-pairs-in-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/2421-maximum-number-of-pairs-in-array) |
 | [2427-first-letter-to-appear-twice](https://github.com/DEEPAKHP2005/leetcode/tree/master/2427-first-letter-to-appear-twice) |
+| [3094-minimum-number-of-operations-to-make-array-empty](https://github.com/DEEPAKHP2005/leetcode/tree/master/3094-minimum-number-of-operations-to-make-array-empty) |
 | [4354-unique-middle-element](https://github.com/DEEPAKHP2005/leetcode/tree/master/4354-unique-middle-element) |
 ## Bit Manipulation
 |  |
