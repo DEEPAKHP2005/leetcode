@@ -174,6 +174,7 @@
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3194-find-words-containing-character](https://github.com/DEEPAKHP2005/leetcode/tree/master/3194-find-words-containing-character) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
+| [3351-maximize-happiness-of-selected-children](https://github.com/DEEPAKHP2005/leetcode/tree/master/3351-maximize-happiness-of-selected-children) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/DEEPAKHP2005/leetcode/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [3582-find-indices-of-stable-mountains](https://github.com/DEEPAKHP2005/leetcode/tree/master/3582-find-indices-of-stable-mountains) |
@@ -468,6 +469,7 @@
 | [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
 | [2767-maximum-sum-with-exactly-k-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2767-maximum-sum-with-exactly-k-elements) |
 | [2828-lexicographically-smallest-string-after-substring-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2828-lexicographically-smallest-string-after-substring-operation) |
+| [3351-maximize-happiness-of-selected-children](https://github.com/DEEPAKHP2005/leetcode/tree/master/3351-maximize-happiness-of-selected-children) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [3738-make-array-non-decreasing](https://github.com/DEEPAKHP2005/leetcode/tree/master/3738-make-array-non-decreasing) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/DEEPAKHP2005/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
@@ -540,6 +542,7 @@
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
 | [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
 | [2891-maximum-beauty-of-an-array-after-applying-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2891-maximum-beauty-of-an-array-after-applying-operation) |
+| [3351-maximize-happiness-of-selected-children](https://github.com/DEEPAKHP2005/leetcode/tree/master/3351-maximize-happiness-of-selected-children) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/DEEPAKHP2005/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4418-number-of-intersecting-interval-pairs-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4418-number-of-intersecting-interval-pairs-i) |
