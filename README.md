@@ -372,6 +372,7 @@
 | [1321-get-equal-substrings-within-budget](https://github.com/DEEPAKHP2005/leetcode/tree/master/1321-get-equal-substrings-within-budget) |
 | [1341-split-a-string-in-balanced-strings](https://github.com/DEEPAKHP2005/leetcode/tree/master/1341-split-a-string-in-balanced-strings) |
 | [1530-check-if-a-string-can-break-another-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/1530-check-if-a-string-can-break-another-string) |
+| [1652-minimum-suffix-flips](https://github.com/DEEPAKHP2005/leetcode/tree/master/1652-minimum-suffix-flips) |
 | [1666-make-the-string-great](https://github.com/DEEPAKHP2005/leetcode/tree/master/1666-make-the-string-great) |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/DEEPAKHP2005/leetcode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/DEEPAKHP2005/leetcode/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
@@ -442,6 +443,7 @@
 | [1530-check-if-a-string-can-break-another-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/1530-check-if-a-string-can-break-another-string) |
 | [1604-least-number-of-unique-integers-after-k-removals](https://github.com/DEEPAKHP2005/leetcode/tree/master/1604-least-number-of-unique-integers-after-k-removals) |
 | [1616-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/DEEPAKHP2005/leetcode/tree/master/1616-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
+| [1652-minimum-suffix-flips](https://github.com/DEEPAKHP2005/leetcode/tree/master/1652-minimum-suffix-flips) |
 | [1683-maximum-number-of-coins-you-can-get](https://github.com/DEEPAKHP2005/leetcode/tree/master/1683-maximum-number-of-coins-you-can-get) |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/DEEPAKHP2005/leetcode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1762-furthest-building-you-can-reach](https://github.com/DEEPAKHP2005/leetcode/tree/master/1762-furthest-building-you-can-reach) |
