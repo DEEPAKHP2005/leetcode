@@ -166,6 +166,7 @@
 | [2497-maximum-matching-of-players-with-trainers](https://github.com/DEEPAKHP2005/leetcode/tree/master/2497-maximum-matching-of-players-with-trainers) |
 | [2616-maximal-score-after-applying-k-operations](https://github.com/DEEPAKHP2005/leetcode/tree/master/2616-maximal-score-after-applying-k-operations) |
 | [2664-maximize-greatness-of-an-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/2664-maximize-greatness-of-an-array) |
+| [2692-take-gifts-from-the-richest-pile](https://github.com/DEEPAKHP2005/leetcode/tree/master/2692-take-gifts-from-the-richest-pile) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/DEEPAKHP2005/leetcode/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
 | [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
@@ -278,6 +279,7 @@
 | [2271-rearrange-array-elements-by-sign](https://github.com/DEEPAKHP2005/leetcode/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2299-merge-nodes-in-between-zeros](https://github.com/DEEPAKHP2005/leetcode/tree/master/2299-merge-nodes-in-between-zeros) |
 | [2470-removing-stars-from-a-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/2470-removing-stars-from-a-string) |
+| [2692-take-gifts-from-the-richest-pile](https://github.com/DEEPAKHP2005/leetcode/tree/master/2692-take-gifts-from-the-richest-pile) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [4384-elevator-requests-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4384-elevator-requests-i) |
 ## Sliding Window
@@ -573,6 +575,7 @@
 | [2418-minimum-sum-of-squared-difference](https://github.com/DEEPAKHP2005/leetcode/tree/master/2418-minimum-sum-of-squared-difference) |
 | [2488-divide-intervals-into-minimum-number-of-groups](https://github.com/DEEPAKHP2005/leetcode/tree/master/2488-divide-intervals-into-minimum-number-of-groups) |
 | [2616-maximal-score-after-applying-k-operations](https://github.com/DEEPAKHP2005/leetcode/tree/master/2616-maximal-score-after-applying-k-operations) |
+| [2692-take-gifts-from-the-richest-pile](https://github.com/DEEPAKHP2005/leetcode/tree/master/2692-take-gifts-from-the-richest-pile) |
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
 ## Quickselect
 |  |
