@@ -176,6 +176,7 @@
 | [3094-minimum-number-of-operations-to-make-array-empty](https://github.com/DEEPAKHP2005/leetcode/tree/master/3094-minimum-number-of-operations-to-make-array-empty) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3194-find-words-containing-character](https://github.com/DEEPAKHP2005/leetcode/tree/master/3194-find-words-containing-character) |
+| [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [3351-maximize-happiness-of-selected-children](https://github.com/DEEPAKHP2005/leetcode/tree/master/3351-maximize-happiness-of-selected-children) |
 | [3372-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/DEEPAKHP2005/leetcode/tree/master/3372-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -260,6 +261,7 @@
 | [2677-cousins-in-binary-tree-ii](https://github.com/DEEPAKHP2005/leetcode/tree/master/2677-cousins-in-binary-tree-ii) |
 | [3094-minimum-number-of-operations-to-make-array-empty](https://github.com/DEEPAKHP2005/leetcode/tree/master/3094-minimum-number-of-operations-to-make-array-empty) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
+| [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/DEEPAKHP2005/leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4415-count-values-with-equally-spaced-occurrences-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4415-count-values-with-equally-spaced-occurrences-i) |
@@ -280,6 +282,7 @@
 | [2299-merge-nodes-in-between-zeros](https://github.com/DEEPAKHP2005/leetcode/tree/master/2299-merge-nodes-in-between-zeros) |
 | [2470-removing-stars-from-a-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/2470-removing-stars-from-a-string) |
 | [2692-take-gifts-from-the-richest-pile](https://github.com/DEEPAKHP2005/leetcode/tree/master/2692-take-gifts-from-the-richest-pile) |
+| [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [4384-elevator-requests-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4384-elevator-requests-i) |
 ## Sliding Window
@@ -549,6 +552,7 @@
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
 | [2756-buy-two-chocolates](https://github.com/DEEPAKHP2005/leetcode/tree/master/2756-buy-two-chocolates) |
 | [2891-maximum-beauty-of-an-array-after-applying-operation](https://github.com/DEEPAKHP2005/leetcode/tree/master/2891-maximum-beauty-of-an-array-after-applying-operation) |
+| [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 | [3351-maximize-happiness-of-selected-children](https://github.com/DEEPAKHP2005/leetcode/tree/master/3351-maximize-happiness-of-selected-children) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/DEEPAKHP2005/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
@@ -577,6 +581,7 @@
 | [2616-maximal-score-after-applying-k-operations](https://github.com/DEEPAKHP2005/leetcode/tree/master/2616-maximal-score-after-applying-k-operations) |
 | [2692-take-gifts-from-the-richest-pile](https://github.com/DEEPAKHP2005/leetcode/tree/master/2692-take-gifts-from-the-richest-pile) |
 | [2725-mice-and-cheese](https://github.com/DEEPAKHP2005/leetcode/tree/master/2725-mice-and-cheese) |
+| [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 ## Quickselect
 |  |
 | ------- |
