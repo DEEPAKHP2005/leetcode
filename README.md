@@ -379,6 +379,7 @@
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/DEEPAKHP2005/leetcode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/DEEPAKHP2005/leetcode/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1770-minimum-deletions-to-make-character-frequencies-unique](https://github.com/DEEPAKHP2005/leetcode/tree/master/1770-minimum-deletions-to-make-character-frequencies-unique) |
+| [1954-replace-all-digits-with-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/1954-replace-all-digits-with-characters) |
 | [2032-largest-odd-number-in-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/2032-largest-odd-number-in-string) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/DEEPAKHP2005/leetcode/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/DEEPAKHP2005/leetcode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
