@@ -2,18 +2,16 @@ class Solution {
 public:
     string largestOddNumber(string num) {
         int n = num.size();
-        int i=0;
-        int j = n-1;
         string ans;
-        while(j>=0){
-            if(num[j]%2!=0){
+        int start = -1;
+        for(int i=n-1;i>=0;i--){
+            if((num[i]-'0')%2!=0){
+                start = i;
                 break;
-            }
-            j--;
+            } 
         }
-        while(i<=j){
-            ans += (char)num[i];
-            i++;
+        for(int j=0;j<=start;j++){
+            ans += (char)num[j];
         }
         return ans;
     }
