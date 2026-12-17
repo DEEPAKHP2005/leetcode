@@ -6,12 +6,7 @@ public:
         for(const auto &x : target){
             if(x != z){
                 count++;
-                if(z=='0'){
-                    z='1';
-                }
-                else{
-                    z = '0';
-                }
+                z = x;
             }
         }
         return count;
