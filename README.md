@@ -267,6 +267,7 @@
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 | [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/DEEPAKHP2005/leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4415-count-values-with-equally-spaced-occurrences-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4415-count-values-with-equally-spaced-occurrences-i) |
 ## Floyd's Cycle Finding Algorithm
@@ -397,6 +398,7 @@
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/3150-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3194-find-words-containing-character](https://github.com/DEEPAKHP2005/leetcode/tree/master/3194-find-words-containing-character) |
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4044-maximum-bitwise-xor-after-rearrangement](https://github.com/DEEPAKHP2005/leetcode/tree/master/4044-maximum-bitwise-xor-after-rearrangement) |
 ## Binary Search
 |  |
@@ -497,6 +499,7 @@
 | [3351-maximize-happiness-of-selected-children](https://github.com/DEEPAKHP2005/leetcode/tree/master/3351-maximize-happiness-of-selected-children) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
 | [3738-make-array-non-decreasing](https://github.com/DEEPAKHP2005/leetcode/tree/master/3738-make-array-non-decreasing) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4044-maximum-bitwise-xor-after-rearrangement](https://github.com/DEEPAKHP2005/leetcode/tree/master/4044-maximum-bitwise-xor-after-rearrangement) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/DEEPAKHP2005/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DEEPAKHP2005/leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -572,6 +575,7 @@
 | [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 | [3351-maximize-happiness-of-selected-children](https://github.com/DEEPAKHP2005/leetcode/tree/master/3351-maximize-happiness-of-selected-children) |
 | [3390-minimum-rectangles-to-cover-points](https://github.com/DEEPAKHP2005/leetcode/tree/master/3390-minimum-rectangles-to-cover-points) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/DEEPAKHP2005/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DEEPAKHP2005/leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4418-number-of-intersecting-interval-pairs-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4418-number-of-intersecting-interval-pairs-i) |
@@ -639,6 +643,7 @@
 | [2421-maximum-number-of-pairs-in-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/2421-maximum-number-of-pairs-in-array) |
 | [2427-first-letter-to-appear-twice](https://github.com/DEEPAKHP2005/leetcode/tree/master/2427-first-letter-to-appear-twice) |
 | [3094-minimum-number-of-operations-to-make-array-empty](https://github.com/DEEPAKHP2005/leetcode/tree/master/3094-minimum-number-of-operations-to-make-array-empty) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4354-unique-middle-element](https://github.com/DEEPAKHP2005/leetcode/tree/master/4354-unique-middle-element) |
 ## Bit Manipulation
 |  |
