@@ -314,6 +314,7 @@
 | [0069-sqrtx](https://github.com/DEEPAKHP2005/leetcode/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/DEEPAKHP2005/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/DEEPAKHP2005/leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/DEEPAKHP2005/leetcode/tree/master/0319-bulb-switcher) |
 | [0445-add-two-numbers-ii](https://github.com/DEEPAKHP2005/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/DEEPAKHP2005/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0738-monotone-increasing-digits](https://github.com/DEEPAKHP2005/leetcode/tree/master/0738-monotone-increasing-digits) |
@@ -917,4 +918,8 @@
 |  |
 | ------- |
 | [1028-interval-list-intersections](https://github.com/DEEPAKHP2005/leetcode/tree/master/1028-interval-list-intersections) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/DEEPAKHP2005/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
