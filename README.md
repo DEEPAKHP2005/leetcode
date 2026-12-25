@@ -387,6 +387,7 @@
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/DEEPAKHP2005/leetcode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/DEEPAKHP2005/leetcode/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [1770-minimum-deletions-to-make-character-frequencies-unique](https://github.com/DEEPAKHP2005/leetcode/tree/master/1770-minimum-deletions-to-make-character-frequencies-unique) |
+| [1807-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/DEEPAKHP2005/leetcode/tree/master/1807-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1954-replace-all-digits-with-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/1954-replace-all-digits-with-characters) |
 | [2032-largest-odd-number-in-string](https://github.com/DEEPAKHP2005/leetcode/tree/master/2032-largest-odd-number-in-string) |
 | [2088-minimum-time-to-type-word-using-special-typewriter](https://github.com/DEEPAKHP2005/leetcode/tree/master/2088-minimum-time-to-type-word-using-special-typewriter) |
@@ -463,6 +464,7 @@
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/DEEPAKHP2005/leetcode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1762-furthest-building-you-can-reach](https://github.com/DEEPAKHP2005/leetcode/tree/master/1762-furthest-building-you-can-reach) |
 | [1770-minimum-deletions-to-make-character-frequencies-unique](https://github.com/DEEPAKHP2005/leetcode/tree/master/1770-minimum-deletions-to-make-character-frequencies-unique) |
+| [1807-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/DEEPAKHP2005/leetcode/tree/master/1807-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1829-maximum-units-on-a-truck](https://github.com/DEEPAKHP2005/leetcode/tree/master/1829-maximum-units-on-a-truck) |
 | [1930-maximum-number-of-consecutive-values-you-can-make](https://github.com/DEEPAKHP2005/leetcode/tree/master/1930-maximum-number-of-consecutive-values-you-can-make) |
 | [1938-minimum-operations-to-make-the-array-increasing](https://github.com/DEEPAKHP2005/leetcode/tree/master/1938-minimum-operations-to-make-the-array-increasing) |
