@@ -191,6 +191,7 @@
 | [4080-smallest-missing-multiple-of-k](https://github.com/DEEPAKHP2005/leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DEEPAKHP2005/leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/DEEPAKHP2005/leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
+| [4212-toggle-light-bulbs](https://github.com/DEEPAKHP2005/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4256-construct-uniform-parity-array-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/DEEPAKHP2005/leetcode/tree/master/4258-construct-uniform-parity-array-ii) |
 | [4284-smallest-stable-index-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4284-smallest-stable-index-i) |
@@ -269,6 +270,7 @@
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/DEEPAKHP2005/leetcode/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4212-toggle-light-bulbs](https://github.com/DEEPAKHP2005/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4415-count-values-with-equally-spaced-occurrences-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4415-count-values-with-equally-spaced-occurrences-i) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -289,6 +291,7 @@
 | [2692-take-gifts-from-the-richest-pile](https://github.com/DEEPAKHP2005/leetcode/tree/master/2692-take-gifts-from-the-richest-pile) |
 | [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
+| [4212-toggle-light-bulbs](https://github.com/DEEPAKHP2005/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4384-elevator-requests-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4384-elevator-requests-i) |
 ## Sliding Window
 |  |
@@ -581,6 +584,7 @@
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/DEEPAKHP2005/leetcode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/DEEPAKHP2005/leetcode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/DEEPAKHP2005/leetcode/tree/master/4212-toggle-light-bulbs) |
 | [4418-number-of-intersecting-interval-pairs-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4418-number-of-intersecting-interval-pairs-i) |
 ## Heap (Priority Queue)
 |  |
