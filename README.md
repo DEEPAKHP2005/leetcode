@@ -292,6 +292,7 @@
 | [3306-mark-elements-on-array-by-performing-queries](https://github.com/DEEPAKHP2005/leetcode/tree/master/3306-mark-elements-on-array-by-performing-queries) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [4212-toggle-light-bulbs](https://github.com/DEEPAKHP2005/leetcode/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/DEEPAKHP2005/leetcode/tree/master/4275-traffic-signal-color) |
 | [4384-elevator-requests-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4384-elevator-requests-i) |
 ## Sliding Window
 |  |
@@ -344,6 +345,7 @@
 | [4248-count-commas-in-range-ii](https://github.com/DEEPAKHP2005/leetcode/tree/master/4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/DEEPAKHP2005/leetcode/tree/master/4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](https://github.com/DEEPAKHP2005/leetcode/tree/master/4275-traffic-signal-color) |
 | [4369-even-number-of-knight-moves](https://github.com/DEEPAKHP2005/leetcode/tree/master/4369-even-number-of-knight-moves) |
 | [4390-minimum-bishop-moves-to-reach-target](https://github.com/DEEPAKHP2005/leetcode/tree/master/4390-minimum-bishop-moves-to-reach-target) |
 ## Prefix Sum
@@ -405,6 +407,7 @@
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/DEEPAKHP2005/leetcode/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DEEPAKHP2005/leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4044-maximum-bitwise-xor-after-rearrangement](https://github.com/DEEPAKHP2005/leetcode/tree/master/4044-maximum-bitwise-xor-after-rearrangement) |
+| [4275-traffic-signal-color](https://github.com/DEEPAKHP2005/leetcode/tree/master/4275-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
