@@ -4,10 +4,10 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        long long r = n;
-        long long l = 0;
+        int  r = n;
+        int l = 0;
         while(l<=r){
-            long long mid = (l+r)/2;
+            int mid = l + (r-l)/2;
             if(isBadVersion(mid)){
                 r = mid - 1;
             }
